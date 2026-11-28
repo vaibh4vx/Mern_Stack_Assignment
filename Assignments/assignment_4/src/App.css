@@ -1,0 +1,40 @@
+body {
+  font-family: Arial;
+  background-color: lightgray;
+  margin: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: darkblue;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: white;
+  width: 220px;
+  padding: 20px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  text-align: center;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 5px;
+  background-color: darkblue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: green;
+}
