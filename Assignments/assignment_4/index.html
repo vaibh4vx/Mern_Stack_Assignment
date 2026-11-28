@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Tech Fest Registration</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>College Tech Fest 2026</h1>
+        <p>Register yourself for our college tech fest!</p>
+    </header>
+
+    <main>
+
+        <h2>Registration Form</h2>
+
+        <form id="registrationForm">
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name">
+
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+
+            <br><br>
+
+            <label for="mobile">Mobile Number:</label>
+            <input type="tel" id="mobile" name="mobile">
+
+            <br><br>
+
+            <label for="event">Select Event:</label>
+            <select id="event" name="event">
+                <option value="">Choose Event</option>
+                <option value="Coding Competition">Coding Competition</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Quiz Competition">Quiz Competition</option>
+            </select>
+
+            <br><br>
+
+            <label>Year:</label>
+            <br>
+
+            <input type="radio" name="year" value="1st Year">
+            <label>1st Year</label>
+
+            <input type="radio" name="year" value="2nd Year">
+            <label>2nd Year</label>
+
+            <br><br>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 College Tech Fest. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+
+body {
+    font-family: Arial;
+    background-color: lightgray;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Main Section */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    width: 350px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid gray;
+}
+
+/* Form */
+form {
+    width: 100%;
+}
+
+input, select {
+    padding: 8px;
+    margin-top: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+    width: 95%;
+}
+
+button {
+    background-color: darkblue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Button Hover */
+button:hover {
+    background-color: green;
+}
+
+/* Message */
+#message {
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: darkblue;
+    color: white;
+    padding: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    main {
+        width: 80%;
+        margin: 20px auto;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+}
