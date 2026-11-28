@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Product Information</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        /* Class Selector */
+        .product-card {
+            background-color: white;
+            width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 2px solid gray;
+            border-radius: 10px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .product-card img {
+            width: 200px;
+            height: 200px;
+        }
+
+        .details {
+            padding: 10px;
+        }
+
+        /* ID Selector */
+        #price {
+            color: green;
+            font-size: 22px;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        input {
+            padding: 5px;
+            width: 60px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 650px) {
+            .product-card {
+                width: auto;
+                flex-direction: column;
+            }
+
+            .product-card img {
+                width: 100%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Product Information</h1>
+
+    <div class="product-card">
+
+        <img src="https://images.unsplash.com/photo-1527814050087-3793815479db" alt="Wireless Mouse">
+
+        <div class="details">
+
+            <h2>Wireless Mouse</h2>
+
+            <p>
+                This is a wireless mouse which is useful for computers
+                and laptops. It provides smooth working and is easy to use.
+            </p>
+
+            <h3 id="price">Price: Rs. 800</h3>
+
+            <h3>Product Features</h3>
+
+            <ul>
+                <li>Wireless Connectivity</li>
+                <li>Comfortable Design</li>
+                <li>Long Battery Life</li>
+            </ul>
+
+            <section>
+                <h3>Category</h3>
+                <p>Computer Accessories</p>
+            </section>
+
+            <label for="quantity">Enter Quantity:</label>
+            <input type="number" id="quantity" value="1" min="1">
+
+            <br><br>
+
+            <button onclick="calculatePrice()">Calculate Price</button>
+            <button type="reset" onclick="document.getElementById('result').innerHTML = ''">
+                Reset
+            </button>
+            <h3 id="result"></h3>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        function calculatePrice() {
+
+            let price = 800;
+
+            let quantity = document.getElementById("quantity").value;
+
+            let total = price * quantity;
+
+            document.getElementById("result").innerHTML =
+                "Total Price: Rs. " + total;
+
+        }
+
+    </script>
+    <script src="script.js"></script>r
+</body>
+
+</html>
